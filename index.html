@@ -3,413 +3,238 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="대학생 취업 및 인턴십 지원을 위한 개인 포트폴리오 웹사이트입니다. 전공 지식, 핵심 역량, 프로젝트와 활동 경험을 소개합니다." />
-  <title>노준영 | 대학생 포트폴리오</title>
+  <title>노준영 | 청춘과 낭만</title>
+  <meta name="description" content="영남대학교 경영학과 노준영의 자기소개 페이지. 사람들 사이에서 제가 할 수 있는 일을 찾습니다." />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- ===== Header / Navigation ===== -->
-  <header class="header" id="header">
-    <div class="header__inner">
-      <a class="logo" href="#home">노준영<span class="logo__dot">.dev</span></a>
+  <a class="skip" href="#about">본문으로 바로 가기</a>
 
-      <button
-        type="button"
-        class="nav-toggle"
-        id="navToggle"
-        aria-label="메뉴 열기"
-        aria-expanded="false"
-        aria-controls="navMenu"
-      >
-        <span class="nav-toggle__bar"></span>
-        <span class="nav-toggle__bar"></span>
-        <span class="nav-toggle__bar"></span>
-      </button>
+  <!-- ===== 표지 상단 ===== -->
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <a class="brand" href="#about">
+        <svg class="brand__bird" viewBox="0 0 26 22" aria-hidden="true" focusable="false">
+          <path d="M2 16C5 8 9 8 13 12c4-4 8-4 11 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="brand__name">노준영</span>
+      </a>
 
-      <nav class="nav" id="navMenu" aria-label="주요 메뉴">
-        <ul class="nav__list">
-          <li><a class="nav__link is-active" href="#home">Home</a></li>
-          <li><a class="nav__link" href="#about">About</a></li>
-          <li><a class="nav__link" href="#skills">Skills</a></li>
-          <li><a class="nav__link" href="#projects">Projects</a></li>
-          <li><a class="nav__link" href="#experience">Experience</a></li>
-          <li><a class="nav__link" href="#contact">Contact</a></li>
+      <nav class="menu" aria-label="주 메뉴">
+        <ul class="menu__list">
+          <li><a class="menu__link is-active" href="#about" aria-current="location">소개</a></li>
+          <li><a class="menu__link" href="#activity">활동</a></li>
+          <li><a class="menu__link" href="#daily">일상</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- ===== Home ===== -->
-    <section class="section section--home" id="home">
-      <div class="container hero">
-        <div class="hero__content">
-          <p class="eyebrow">Front-end Developer</p>
-          <h1 class="hero__title">
-            사용자 경험을 설계하는<br />
-            대학생 개발자, <span class="accent">노준영</span>입니다
-          </h1>
-          <p class="hero__desc">
-            컴퓨터공학과 4학년으로, 웹 프론트엔드 개발과 UI/UX 설계에 관심이 있습니다.
-            배운 것을 기록하고 실제 서비스로 만들어내는 과정을 좋아합니다.
-          </p>
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="#projects">프로젝트 보기</a>
-            <a class="btn btn--ghost" href="#contact">연락하기</a>
-          </div>
-          <dl class="hero__meta">
-            <div class="hero__meta-item">
-              <dt>전공</dt>
-              <dd>컴퓨터공학과</dd>
-            </div>
-            <div class="hero__meta-item">
-              <dt>관심 분야</dt>
-              <dd>웹 프론트엔드 · UI/UX</dd>
-            </div>
-            <div class="hero__meta-item">
-              <dt>희망 직무</dt>
-              <dd>프론트엔드 개발 인턴</dd>
-            </div>
-          </dl>
-        </div>
-
-        <div class="hero__visual" aria-hidden="true">
-          <div class="clay-blob clay-blob--one"></div>
-          <div class="clay-blob clay-blob--two"></div>
-          <div class="clay-device">
-            <div class="clay-device__bar">
-              <span></span><span></span><span></span>
-            </div>
-            <div class="clay-device__screen">
-              <div class="clay-device__line"></div>
-              <div class="clay-device__line clay-device__line--short"></div>
-              <div class="clay-device__grid">
-                <span></span><span></span><span></span><span></span>
-              </div>
-            </div>
-          </div>
-          <div class="clay-chip clay-chip--code">&lt;/&gt;</div>
-          <div class="clay-chip clay-chip--ui">UI/UX</div>
-        </div>
-      </div>
-    </section>
-    <!-- ===== About ===== -->
-    <section class="section section--alt" id="about">
-      <div class="container">
-        <header class="section__header">
-          <p class="eyebrow">About</p>
-          <h2 class="section__title">자기소개</h2>
-          <p class="section__desc">꾸준히 배우고, 기록하고, 만들어내는 개발자가 되고 싶습니다.</p>
-        </header>
-
-        <div class="about">
-          <div class="about__text">
-            <p>
-              안녕하세요. 컴퓨터공학과 4학년에 재학 중인 노준영입니다. 전공 수업에서 배운
-              기초 지식을 바탕으로 팀 프로젝트와 동아리 활동에서 실제 결과물을 만들어 왔습니다.
-            </p>
-            <p>
-              사용자가 자연스럽게 사용할 수 있는 화면을 설계하는 데 관심이 많고, 그 결과를
-              코드로 구현하는 과정을 즐깁니다. 부족한 부분은 기록으로 남기고 다시 시도하는
-              방식으로 꾸준히 개선해 나가고 있습니다.
-            </p>
+    <!-- ===== 01. 소개 ===== -->
+    <section class="section hero" id="about">
+      <div class="wrap hero__grid">
+        <div class="hero__col">
+          <div class="hero__text">
+            <p class="label">01 · 소개</p>
+            <h1 class="hero__title">사람들 사이에서,<br />내가 할 수 있는 일을 찾습니다.</h1>
+            <p class="hero__intro">영남대학교 경영학과 노준영입니다.</p>
           </div>
 
-          <ul class="about__list">
-            <li class="about__item">
-              <span class="about__label">학력</span>
-              <span class="about__value">한국대학교 컴퓨터공학과 (2022.03 ~ 2026.02 졸업 예정)</span>
-            </li>
-            <li class="about__item">
-              <span class="about__label">학점</span>
-              <span class="about__value">3.9 / 4.5</span>
-            </li>
-            <li class="about__item">
-              <span class="about__label">관심 과목</span>
-              <span class="about__value">웹 프로그래밍, 데이터베이스, HCI</span>
-            </li>
-            <li class="about__item">
-              <span class="about__label">활동</span>
-              <span class="about__value">교내 웹 개발 동아리 'CodeLab' 3기 (2023.03 ~ 현재)</span>
-            </li>
-          </ul>
+          <a class="hero__link" href="#activity">내 활동 보기 <span aria-hidden="true">↓</span></a>
         </div>
+
+        <figure class="portrait">
+          <!-- 사진이 없을 때 보이는 창문 일러스트 -->
+          <div class="portrait__fallback" aria-hidden="true">
+            <svg class="portrait__art" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" focusable="false">
+              <!-- 창유리 -->
+              <rect x="56" y="72" width="288" height="316" fill="#ffffff" opacity="0.45" />
+              <!-- 창밖의 해 -->
+              <circle cx="276" cy="148" r="26" fill="none" stroke="#315bd6" stroke-width="2.5" opacity="0.55" />
+              <!-- 창밖의 새 -->
+              <path d="M104 158C107 150 111 150 115 155c4-5 8-5 11 3" fill="none" stroke="#315bd6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              <!-- 창틀 -->
+              <g fill="none" stroke="#315bd6" stroke-width="3" stroke-linejoin="round">
+                <rect x="56" y="72" width="288" height="316" />
+                <line x1="200" y1="72" x2="200" y2="388" />
+                <line x1="56" y1="230" x2="344" y2="230" />
+              </g>
+              <!-- 창틀 아래 선반 -->
+              <rect x="40" y="388" width="320" height="12" fill="#315bd6" opacity="0.9" />
+              <!-- 안내 문구 -->
+              <text x="200" y="452" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="5" fill="#315bd6" opacity="0.7">PHOTO 4 : 5</text>
+            </svg>
+          </div>
+          <img class="portrait__img" src="assets/profile.jpg" alt="노준영 인물 사진" />
+        </figure>
       </div>
     </section>
 
-    <!-- ===== Skills ===== -->
-    <section class="section" id="skills">
-      <div class="container">
-        <header class="section__header">
-          <p class="eyebrow">Skills</p>
-          <h2 class="section__title">보유 기술 및 핵심 역량</h2>
-          <p class="section__desc">프로젝트에서 직접 사용해 본 기술을 중심으로 정리했습니다.</p>
-        </header>
+    <!-- ===== 02. 활동 ===== -->
+    <section class="section section--activity" id="activity">
+      <div class="wrap">
+        <p class="label">02 · 활동</p>
+        <h2 class="section__title">내가 사람을 만나는 세 가지 방식</h2>
 
-        <div class="skills">
-          <div class="skills__group">
-            <h3 class="skills__group-title">Technical Skills</h3>
-            <ul class="skill-list">
-              <li class="skill">
-                <div class="skill__head">
-                  <span class="skill__name">HTML / CSS</span>
-                  <span class="skill__level">Advanced</span>
-                </div>
-                <div class="skill__bar"><span class="skill__fill" style="width: 90%"></span></div>
-              </li>
-              <li class="skill">
-                <div class="skill__head">
-                  <span class="skill__name">JavaScript</span>
-                  <span class="skill__level">Intermediate</span>
-                </div>
-                <div class="skill__bar"><span class="skill__fill" style="width: 75%"></span></div>
-              </li>
-              <li class="skill">
-                <div class="skill__head">
-                  <span class="skill__name">React</span>
-                  <span class="skill__level">Beginner</span>
-                </div>
-                <div class="skill__bar"><span class="skill__fill" style="width: 55%"></span></div>
-              </li>
-              <li class="skill">
-                <div class="skill__head">
-                  <span class="skill__name">Git / GitHub</span>
-                  <span class="skill__level">Intermediate</span>
-                </div>
-                <div class="skill__bar"><span class="skill__fill" style="width: 70%"></span></div>
-              </li>
-            </ul>
-          </div>
+        <ol class="index">
+          <li class="index__row">
+            <span class="index__verb">기록하다</span>
+            <span class="index__name">영대문화</span>
+            <span class="index__desc">교지국에서 야구동아리 이야기를 기사로 담았습니다.</span>
+          </li>
+          <li class="index__row">
+            <span class="index__verb">듣다</span>
+            <span class="index__name">또래상담</span>
+            <span class="index__desc">진로와 학교생활을 고민하는 학우들의 이야기를 듣습니다.</span>
+          </li>
+          <li class="index__row">
+            <span class="index__verb">이끌다</span>
+            <span class="index__name">해외자원봉사</span>
+            <span class="index__desc">방글라데시로 떠날 18명의 팀원과 교육봉사와 문화교류를 준비하고 있습니다.</span>
+          </li>
+        </ol>
 
-          <div class="skills__group">
-            <h3 class="skills__group-title">Soft Skills</h3>
-            <ul class="tag-list">
-              <li class="tag">팀 커뮤니케이션</li>
-              <li class="tag">일정 관리</li>
-              <li class="tag">문서화</li>
-              <li class="tag">사용자 관점 사고</li>
-              <li class="tag">문제 해결</li>
-              <li class="tag">발표 및 의사 전달</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- ===== Projects ===== -->
-    <section class="section section--alt" id="projects">
-      <div class="container">
-        <header class="section__header">
-          <p class="eyebrow">Projects</p>
-          <h2 class="section__title">프로젝트 수행 경험</h2>
-          <p class="section__desc">기획부터 배포까지 직접 경험한 프로젝트입니다.</p>
-        </header>
+        <h3 class="index__subtitle">그 밖의 활동 기록</h3>
 
-        <div class="projects">
-          <article class="project">
-            <div class="project__top">
-              <span class="project__period">2025.03 ~ 2025.06</span>
-              <span class="project__badge">팀 프로젝트 · 4인</span>
+        <div class="activity-cards">
+          <article class="activity-card">
+            <div class="activity-card__head">
+              <h4 class="activity-card__title">U300 창업경진대회</h4>
+              <span class="activity-card__badge">창업경진대회</span>
             </div>
-            <h3 class="project__title">캠퍼스 공유물품 대여 서비스</h3>
-            <p class="project__desc">
-              학생회관 물품 대여를 온라인으로 신청할 수 있는 웹 서비스입니다. 대여 신청, 반납
-              알림, 관리자 대시보드 화면을 담당했습니다.
-            </p>
-            <ul class="project__points">
-              <li>HTML/CSS로 반응형 화면 4종 구현</li>
-              <li>JavaScript로 대여 신청 폼 유효성 검사 구현</li>
-              <li>GitHub Issue 기반 협업 및 코드 리뷰 진행</li>
+            <p class="activity-card__desc">환웅 벼부산물을 활용한 신재생 에너지 아이템으로 U300 창업경진대회 본선에 진출했습니다.</p>
+            <ul class="activity-card__points">
+              <li>환웅 벼부산물 활용 신재생 에너지 아이템</li>
+              <li>U300 창업경진대회 본선 진출</li>
             </ul>
-            <ul class="tag-list">
-              <li class="tag">HTML</li>
-              <li class="tag">CSS</li>
-              <li class="tag">JavaScript</li>
-              <li class="tag">GitHub</li>
+            <ul class="activity-card__tags">
+              <li class="activity-card__tag">창업경진대회</li>
+              <li class="activity-card__tag">아이디어</li>
+              <li class="activity-card__tag">신재생에너지</li>
+              <li class="activity-card__tag">예선통과</li>
             </ul>
-            <div class="project__links">
-              <a class="project__link" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub 저장소</a>
-              <a class="project__link" href="#projects" aria-disabled="true" tabindex="-1">시연 영상 (준비 중)</a>
-            </div>
           </article>
 
-          <article class="project">
-            <div class="project__top">
-              <span class="project__period">2024.09 ~ 2024.12</span>
-              <span class="project__badge">개인 프로젝트</span>
+          <article class="activity-card">
+            <div class="activity-card__head">
+              <h4 class="activity-card__title">시장살리기 프로젝트 소소디 3기</h4>
+              <span class="activity-card__badge">수상</span>
             </div>
-            <h3 class="project__title">나의 소비 기록 대시보드</h3>
-            <p class="project__desc">
-              월별 소비 내역을 직접 입력하고 카테고리별 비율을 차트로 확인할 수 있는 정적 웹
-              앱입니다. 데이터는 브라우저 저장소에만 보관됩니다.
-            </p>
-            <ul class="project__points">
-              <li>JavaScript 배열/객체 메서드로 데이터 집계 로직 작성</li>
-              <li>CSS Grid로 대시보드 레이아웃 구성</li>
-              <li>모바일 환경에서의 사용성 개선 (탭 UI 적용)</li>
+            <p class="activity-card__desc">시장살리기 프로젝트 소소디 3기 활동을 마치고 장려상을 수상했습니다.</p>
+            <ul class="activity-card__points">
+              <li>시장살리기 프로젝트 소소디 3기</li>
+              <li>장려상 수상</li>
             </ul>
-            <ul class="tag-list">
-              <li class="tag">JavaScript</li>
-              <li class="tag">CSS Grid</li>
-              <li class="tag">localStorage</li>
+            <ul class="activity-card__tags">
+              <li class="activity-card__tag">시장살리기</li>
+              <li class="activity-card__tag">프로젝트</li>
+              <li class="activity-card__tag">장려상</li>
             </ul>
-            <div class="project__links">
-              <a class="project__link" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub 저장소</a>
-            </div>
           </article>
 
-          <article class="project">
-            <div class="project__top">
-              <span class="project__period">2024.03 ~ 2024.06</span>
-              <span class="project__badge">교내 공모전</span>
+          <article class="activity-card">
+            <div class="activity-card__head">
+              <h4 class="activity-card__title">허밍블럭스 창업</h4>
+              <span class="activity-card__badge">창업</span>
             </div>
-            <h3 class="project__title">도서관 좌석 조회 랜딩 페이지</h3>
-            <p class="project__desc">
-              도서관 좌석 현황을 한눈에 보여주는 랜딩 페이지로, 교내 UI/UX 공모전에 출품했습니다.
-              정보 구조 설계와 화면 구현을 담당했습니다.
-            </p>
-            <ul class="project__points">
-              <li>와이어프레임 → 시안 → 구현 순서로 진행</li>
-              <li>색상 대비를 고려한 접근성 개선</li>
-              <li>공모전 교내 장려상 수상</li>
+            <p class="activity-card__desc">허밍블럭스 창업 활동을 6개월간 이어가며 서비스 기획과 개발을 경험했습니다.</p>
+            <ul class="activity-card__points">
+              <li>허밍블럭스 창업 6개월 활동</li>
+              <li>서비스 기획 및 개발</li>
             </ul>
-            <ul class="tag-list">
-              <li class="tag">UI/UX</li>
-              <li class="tag">HTML</li>
-              <li class="tag">CSS</li>
+            <ul class="activity-card__tags">
+              <li class="activity-card__tag">창업</li>
+              <li class="activity-card__tag">아이디어</li>
+            </ul>
+          </article>
+
+          <article class="activity-card">
+            <div class="activity-card__head">
+              <h4 class="activity-card__title">허니어스 창업</h4>
+              <span class="activity-card__badge">창업</span>
+            </div>
+            <p class="activity-card__desc">허니어스 창업을 이어가며 브랜드와 제품을 기획하고, 최근 성수동 팝업스토어를 열었습니다.</p>
+            <ul class="activity-card__points">
+              <li>브랜드 및 제품 기획</li>
+              <li>성수동 팝업스토어 오픈</li>
+            </ul>
+            <ul class="activity-card__tags">
+              <li class="activity-card__tag">창업</li>
+              <li class="activity-card__tag">브랜드</li>
+              <li class="activity-card__tag">팝업스토어</li>
+            </ul>
+          </article>
+
+          <article class="activity-card">
+            <div class="activity-card__head">
+              <h4 class="activity-card__title">전국연합마케팅동아리 오랑캐</h4>
+              <span class="activity-card__badge">마케팅</span>
+            </div>
+            <p class="activity-card__desc">전국연합마케팅동아리 오랑캐에서 6개월간 활동하며 최고 영상 조회수 300만을 기록했습니다.</p>
+            <ul class="activity-card__points">
+              <li>오랑캐 6개월 활동</li>
+              <li>최고 영상 조회수 300만</li>
+            </ul>
+            <ul class="activity-card__tags">
+              <li class="activity-card__tag">마케팅</li>
+              <li class="activity-card__tag">영상</li>
+              <li class="activity-card__tag">동아리</li>
+            </ul>
+          </article>
+
+          <article class="activity-card">
+            <div class="activity-card__head">
+              <h4 class="activity-card__title">블럭키트 판매강사</h4>
+              <span class="activity-card__badge">강사</span>
+            </div>
+            <p class="activity-card__desc">블럭키트 판매강사로 10건의 수업을 진행했습니다.</p>
+            <ul class="activity-card__points">
+              <li>대구 엑스코, 대구 과학융합센터, 구수산 도서관 등</li>
+              <li>블럭키트 판매강사 10건</li>
+            </ul>
+            <ul class="activity-card__tags">
+              <li class="activity-card__tag">강사</li>
+              <li class="activity-card__tag">교육</li>
+              <li class="activity-card__tag">블럭키트</li>
+            </ul>
+          </article>
+
+          <article class="activity-card">
+            <div class="activity-card__head">
+              <h4 class="activity-card__title">ABP 멘토링</h4>
+              <span class="activity-card__badge">멘토링</span>
+            </div>
+            <p class="activity-card__desc">ABP 멘토링에 참여하며 학우들의 고민을 함께 나눴습니다.</p>
+            <ul class="activity-card__points">
+              <li>ABP 멘토링 참여</li>
+            </ul>
+            <ul class="activity-card__tags">
+              <li class="activity-card__tag">멘토링</li>
+              <li class="activity-card__tag">나눔</li>
             </ul>
           </article>
         </div>
       </div>
     </section>
-    <!-- ===== Experience ===== -->
-    <section class="section" id="experience">
-      <div class="container">
-        <header class="section__header">
-          <p class="eyebrow">Experience</p>
-          <h2 class="section__title">대외활동 · 자격증 · 수상</h2>
-          <p class="section__desc">교내외 활동과 자격증, 수상 경력을 시간 순으로 정리했습니다.</p>
-        </header>
 
-        <div class="experience">
-          <div class="experience__col">
-            <h3 class="experience__col-title">대외활동</h3>
-            <ol class="timeline">
-              <li class="timeline__item">
-                <span class="timeline__date">2024.07 ~ 2024.12</span>
-                <h4 class="timeline__title">교내 웹 개발 동아리 CodeLab — 프론트엔드 파트</h4>
-                <p class="timeline__desc">스터디 운영과 신입 부원 HTML/CSS 교육을 담당했습니다.</p>
-              </li>
-              <li class="timeline__item">
-                <span class="timeline__date">2024.01 ~ 2024.02</span>
-                <h4 class="timeline__title">지역 IT 멘토링 봉사단 — 웹 기초 멘토</h4>
-                <p class="timeline__desc">중학생 대상 웹 기초 수업 8회 진행 (총 16시간).</p>
-              </li>
-              <li class="timeline__item">
-                <span class="timeline__date">2023.03 ~ 2023.12</span>
-                <h4 class="timeline__title">학과 학생회 — 학술부</h4>
-                <p class="timeline__desc">전공 세미나와 개발 워크숍 기획 및 운영을 맡았습니다.</p>
-              </li>
-            </ol>
-          </div>
-
-          <div class="experience__col">
-            <h3 class="experience__col-title">자격증</h3>
-            <ul class="info-list">
-              <li class="info-list__item">
-                <span class="info-list__name">정보처리기사</span>
-                <span class="info-list__meta">필기 합격 · 2025.05</span>
-              </li>
-              <li class="info-list__item">
-                <span class="info-list__name">SQLD (SQL 개발자)</span>
-                <span class="info-list__meta">취득 · 2024.11</span>
-              </li>
-              <li class="info-list__item">
-                <span class="info-list__name">TOEIC 850</span>
-                <span class="info-list__meta">취득 · 2024.08</span>
-              </li>
-            </ul>
-
-            <h3 class="experience__col-title experience__col-title--spaced">수상 경력</h3>
-            <ul class="info-list">
-              <li class="info-list__item">
-                <span class="info-list__name">교내 UI/UX 공모전 장려상</span>
-                <span class="info-list__meta">2024.06</span>
-              </li>
-              <li class="info-list__item">
-                <span class="info-list__name">교내 해커톤 우수상</span>
-                <span class="info-list__meta">2024.02</span>
-              </li>
-              <li class="info-list__item">
-                <span class="info-list__name">학과 성적 우수 장학금</span>
-                <span class="info-list__meta">2023.12</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- ===== Contact ===== -->
-    <section class="section section--alt" id="contact">
-      <div class="container">
-        <header class="section__header">
-          <p class="eyebrow">Contact</p>
-          <h2 class="section__title">연락 및 채용 문의</h2>
-          <p class="section__desc">인턴십·채용 관련 문의는 아래 이메일 또는 GitHub로 연락 주세요.</p>
-        </header>
-
-        <div class="contact">
-          <div class="contact__info">
-            <ul class="contact__list">
-              <li class="contact__item">
-                <span class="contact__label">Email</span>
-                <a class="contact__value" href="mailto:junyoung.no@example.com">junyoung.no@example.com</a>
-              </li>
-              <li class="contact__item">
-                <span class="contact__label">GitHub</span>
-                <a class="contact__value" href="https://github.com/" target="_blank" rel="noopener noreferrer">github.com/junyoung-dev</a>
-              </li>
-              <li class="contact__item">
-                <span class="contact__label">Location</span>
-                <span class="contact__value">서울, 대한민국</span>
-              </li>
-            </ul>
-            <p class="contact__note">
-              메일 회신은 영업일 기준 1~2일 내에 드리고 있습니다. 포트폴리오와 관련된
-              질문도 편하게 보내 주세요.
-            </p>
-          </div>
-
-          <form class="contact__form" id="contactForm" novalidate>
-            <div class="field">
-              <label for="name">이름</label>
-              <input type="text" id="name" name="name" placeholder="홍길동" autocomplete="name" />
-            </div>
-            <div class="field">
-              <label for="email">이메일</label>
-              <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" />
-            </div>
-            <div class="field">
-              <label for="message">문의 내용</label>
-              <textarea id="message" name="message" placeholder="채용 및 인턴십 문의 내용을 입력해 주세요."></textarea>
-            </div>
-            <button type="submit" class="btn btn--primary form__submit">문의 보내기</button>
-            <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
-          </form>
-        </div>
+    <!-- ===== 03. 일상 ===== -->
+    <section class="section section--daily" id="daily">
+      <div class="wrap">
+        <p class="label">03 · 일상</p>
+        <h2 class="section__title">요즘의 나</h2>
+        <p class="daily__text">일주일에 세 번 운동하고, 요즘은 나한테 어울리는 옷을 찾아보는 재미에 빠져 있습니다.</p>
+        <p class="daily__closing">언젠가 멋진 아버지이자 할아버지가 되고 싶습니다.</p>
       </div>
     </section>
   </main>
 
-  <!-- ===== Footer ===== -->
+  <!-- ===== 판권 ===== -->
   <footer class="footer">
-    <div class="container footer__inner">
-      <p class="footer__brand">노준영<span class="logo__dot">.dev</span></p>
-      <p class="footer__note">© 2026 노준영. 대학생 취업 포트폴리오.</p>
-      <ul class="footer__links">
-        <li><a href="mailto:junyoung.no@example.com">Email</a></li>
-        <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-        <li><a href="#home">맨 위로</a></li>
-      </ul>
+    <div class="wrap footer__inner">
+      <p class="footer__name">노준영</p>
+      <p class="footer__meta">영남대학교 경영학과 · 청춘과 낭만</p>
+      <a class="footer__top" href="#about">맨 위로 <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
 
